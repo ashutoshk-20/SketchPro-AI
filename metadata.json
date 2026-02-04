@@ -1,0 +1,5 @@
+{
+  "name": "SketchPro AI",
+  "description": "Transform your rough sketches into professional, high-quality artwork using Gemini's advanced image generation. Features a drawing canvas, upload support, and a testing sandbox.",
+  "requestFramePermissions": []
+}
